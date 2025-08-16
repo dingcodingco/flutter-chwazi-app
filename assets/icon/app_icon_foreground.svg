@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Touch points only -->
+  <circle cx="200" cy="175" r="40" fill="#FF5252" stroke="white" stroke-width="4"/>
+  <circle cx="300" cy="200" r="40" fill="#448AFF" stroke="white" stroke-width="4"/>
+  <circle cx="225" cy="275" r="40" fill="#69F0AE" stroke="white" stroke-width="4"/>
+  <circle cx="275" cy="300" r="40" fill="#FFB74D" stroke="white" stroke-width="4"/>
+  
+  <!-- Star on selected point -->
+  <path d="M 300 180 L 305 190 L 315 190 L 307.5 197.5 L 312.5 207.5 L 300 200 L 287.5 207.5 L 292.5 197.5 L 285 190 L 295 190 Z" fill="white"/>
+</svg>
