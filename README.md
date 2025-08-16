@@ -1,61 +1,61 @@
 # Finger Luck 🎯
 
-A fun multi-touch group selection app inspired by Chwazi - perfect for making random decisions with friends!
+Chwazi에서 영감을 받은 재미있는 멀티터치 그룹 선택 앱 - 친구들과 함께 랜덤 결정을 내릴 때 완벽한 선택!
 
-## ✨ Features
+## ✨ 주요 기능
 
-- **Multi-touch Selection**: Place multiple fingers on the screen to randomly select one or more people
-- **Customizable Selection**: Choose how many people to select (1-10)
-- **Fun Animations**: 6 different selection animations including confetti, lightning, hearts, and more
-- **Sound Effects**: Engaging touch and selection sounds with haptic feedback
-- **Multi-language Support**: Available in English, Korean, Japanese, and Chinese
-- **Dark Mode**: Comfortable viewing in any lighting condition
-- **Firebase Integration**: Analytics and crash reporting for better user experience
+- **멀티터치 선택**: 여러 사람이 동시에 화면에 손가락을 올려 랜덤으로 선택
+- **선택 인원 조절**: 1명부터 10명까지 선택 가능
+- **다양한 애니메이션**: 폭죽, 번개, 하트 등 6가지 재미있는 선택 애니메이션
+- **사운드 효과**: 터치와 선택 시 재미있는 사운드와 햅틱 피드백
+- **다국어 지원**: 한국어, 영어, 일본어, 중국어 지원
+- **다크 모드**: 어떤 조명에서도 편안한 사용
+- **Firebase 연동**: 더 나은 사용자 경험을 위한 분석 및 크래시 리포팅
 
-## 📱 How to Use
+## 📱 사용 방법
 
-1. Gather your friends around the device
-2. Everyone places one finger on the screen simultaneously
-3. Wait for the countdown (or tap the button for instant selection)
-4. The app randomly selects the chosen person(s) with a fun animation
-5. Perfect for deciding who goes first, who pays, or any group decision!
+1. 친구들과 함께 기기 주변에 모입니다
+2. 모든 사람이 동시에 화면에 손가락을 올립니다
+3. 카운트다운을 기다립니다 (또는 버튼을 눌러 즉시 선택)
+4. 앱이 재미있는 애니메이션과 함께 랜덤으로 사람을 선택합니다
+5. 누가 먼저 할지, 누가 낼지, 그룹 결정이 필요할 때 완벽!
 
-## 🛠️ Technical Stack
+## 🛠️ 기술 스택
 
-- **Framework**: Flutter 3.8.1+
-- **State Management**: Provider
-- **Backend Services**: Firebase (Analytics, Crashlytics)
-- **Audio**: Audioplayers
-- **Haptic Feedback**: Vibration
-- **Local Storage**: Shared Preferences
+- **프레임워크**: Flutter 3.8.1+
+- **상태 관리**: Provider
+- **백엔드 서비스**: Firebase (Analytics, Crashlytics)
+- **오디오**: Audioplayers
+- **햅틱 피드백**: Vibration
+- **로컬 저장소**: Shared Preferences
 
-## 🚀 Getting Started
+## 🚀 시작하기
 
-### Prerequisites
+### 사전 준비
 
 - Flutter SDK (^3.8.1)
 - Dart SDK
-- iOS/Android development environment setup
+- iOS/Android 개발 환경 설정
 
-### Installation
+### 설치
 
-1. Clone the repository:
+1. 레포지토리 클론:
 ```bash
 git clone https://github.com/dingcodingco/finger-luck.git
 cd finger-luck
 ```
 
-2. Install dependencies:
+2. 의존성 설치:
 ```bash
 flutter pub get
 ```
 
-3. Run the app:
+3. 앱 실행:
 ```bash
 flutter run
 ```
 
-### Building for Production
+### 프로덕션 빌드
 
 **iOS:**
 ```bash
@@ -67,43 +67,43 @@ flutter build ios --release
 flutter build apk --release
 ```
 
-## 🎨 Customization
+## 🎨 커스터마이징
 
-The app includes various customizable features:
-- Animation styles (Confetti, Lightning, Hearts, Explosion, Black Hole, Shark)
-- Sound effects toggle
-- Haptic feedback intensity
-- Selection delay timer
-- Number of selections
+다양한 설정 가능한 기능들:
+- 애니메이션 스타일 (폭죽, 번개, 하트, 폭발, 블랙홀, 상어)
+- 사운드 효과 켜기/끄기
+- 햅틱 피드백 강도
+- 선택 지연 시간
+- 선택 인원 수
 
-## 📚 Learn More
+## 📚 더 알아보기
 
-Want to build your own apps? Check out these resources:
+나만의 앱을 만들고 싶으신가요? 아래 리소스를 확인해보세요:
 
-### 🎥 YouTube Channel
+### 🎥 유튜브 채널
 [딩코딩코 YouTube](https://www.youtube.com/@%EB%94%A9%EC%BD%94%EB%94%A9%EC%BD%94)
 
-### 📖 Online Course
+### 📖 온라인 강의
 [비개발자 4주만에 수익화 서비스 만들기: AI 바이브코딩 웹 + 앱 ALL IN ONE](https://inf.run/TkFHv)
 
-Learn how to create profitable services in just 4 weeks without coding experience using AI-powered development!
+코딩 경험 없이도 AI를 활용한 개발로 단 4주 만에 수익화 서비스를 만들어보세요!
 
-## 🤝 Contributing
+## 🤝 기여하기
 
-Contributions are welcome! Feel free to:
-- Report bugs
-- Suggest new features
-- Submit pull requests
+기여는 언제나 환영입니다! 자유롭게:
+- 버그 리포트
+- 새로운 기능 제안
+- 풀 리퀘스트 제출
 
-## 📄 License
+## 📄 라이선스
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+이 프로젝트는 MIT 라이선스 하에 있습니다 - 자세한 내용은 LICENSE 파일을 참조하세요.
 
-## 🙏 Acknowledgments
+## 🙏 감사의 말
 
-- Inspired by the Chwazi app
-- Built with Flutter and love
-- Special thanks to the 딩코딩코 community
+- Chwazi 앱에서 영감을 받았습니다
+- Flutter와 사랑으로 만들어졌습니다
+- 딩코딩코 커뮤니티에 특별한 감사를 드립니다
 
 ---
 
